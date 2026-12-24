@@ -1,6 +1,6 @@
 package primeiraAula;
 
-public class exercicio2 {
+public class Exercicio2 {
     public static void main(String[] args) {
         double nota1 = 10;
         double nota2 = 8;

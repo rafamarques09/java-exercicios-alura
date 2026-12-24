@@ -1,6 +1,6 @@
 package primeiraAula;
 
-public class exercicio5 {
+public class Exercicio5 {
     public static void main(String[] args) {
         double precoProduto = 4.99;
         int quantidade = 43;

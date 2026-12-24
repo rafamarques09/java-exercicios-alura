@@ -1,6 +1,6 @@
 package primeiraAula;
 
-public class exercicio1 {
+public class Exercicio1 {
     public static void main(String[] args) {
         double temperaturaEmCelsius = 30.4;
         double temperaturaCelsiusParaFahrenheit = (temperaturaEmCelsius * 1.8 ) + 32;

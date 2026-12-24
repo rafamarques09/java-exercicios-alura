@@ -1,6 +1,6 @@
 package primeiraAula;
 
-public class exercicio6 {
+public class Exercicio6 {
     public static void main(String[] args) {
         double valorEmDolares = 400;
         double valorDolaresParaReais = valorEmDolares * 4.94;

@@ -1,6 +1,6 @@
 package primeiraAula;
 
-public class exercicio4 {
+public class Exercicio4 {
     public static void main(String[] args) {
         char letra;
         String palavra;
