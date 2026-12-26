@@ -2,7 +2,7 @@ package primeiraAula;
 import java.util.Random;
 import java.util.Scanner;
 
-public class Desafio {
+public class Desafio1 {
     public static void main(String[] args) {
         Scanner leitura = new Scanner(System.in);
 
