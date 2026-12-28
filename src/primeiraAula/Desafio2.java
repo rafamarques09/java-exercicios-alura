@@ -17,13 +17,12 @@ public class Desafio2 {
                 =======================================
                 Bem-vindo ao Banco!
                 Nome: %s
-                Saldo: %.2f
+                Saldo: R$ %.2f
                 =======================================
                 """,nome,saldo);
         System.out.println(mensagemInicial);
 
-        while(opcao != 4){
-            System.out.println("""
+        String mensagemOperacoes = """
                     
                     Operações:
                     
@@ -33,7 +32,10 @@ public class Desafio2 {
                     4. Sair
                     
                     Informe a operação que deseja realizar:
-                    """);
+                    """;
+
+        while(opcao != 4){
+            System.out.println(mensagemOperacoes);
             opcao = scanner.nextInt();
 
             if(opcao == 1){
@@ -43,7 +45,7 @@ public class Desafio2 {
                 double valor = scanner.nextDouble();
 
                 saldo += valor;
-                System.out.println("Saldo atualizado: "+saldo);
+                System.out.println("Saldo atualizado: R$ "+saldo);
 
             }else if (opcao == 3){
                 System.out.println("Digite o valor a transferir: ");
@@ -52,7 +54,7 @@ public class Desafio2 {
                     System.out.println("Não há saldo suficiente para realizar a transferência.");
                 }else{
                     saldo -= valor;
-                    System.out.println("Saldo atualizado: "+saldo);
+                    System.out.println("Saldo atualizado: R$ "+saldo);
                 }
             }else if (opcao == 4) {
                 System.out.println("Você saiu do programa");
